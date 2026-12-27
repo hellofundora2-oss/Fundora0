@@ -1,0 +1,8 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'sha256-yggvvWP61a1Z+B9GTmcbjsjNDL8FL5D311gHeDgCd6c=' 'sha256-cdZXrObybBfeOzqx7jHG1+hh/8RcqtqYTOS49QdkfBc=' 'sha256-mhsqaK7NGJHrEx0Nv0wUmB1ETUEYAvAf6m5iIjJ2Vug=' 'sha256-SjeHTF8Ri4xD+vV54aLmwk0NEy9fmpgt8MND+4+cXT8=' 'sha256-VLcBwvG6FvRndfHobvF1WP1L5NGInvL/reCHZYi5TQo='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000
+  Cross-Origin-Opener-Policy: same-origin
